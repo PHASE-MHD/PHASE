@@ -6,8 +6,8 @@ license: MIT
 repository-code: "https://github.com/PHASE-MHD/PHASE"
 url: "https://huggingface.co/phaseMHD"
 authors:
-  - given-names: Radhika
-    family-names: Achikanath Chirakkara
+  - given-names: Radhika Achikanath
+    family-names: Chirakkara
   - given-names: Rajdeep
     family-names: Haldar
   - given-names: Zezheng
@@ -21,8 +21,8 @@ preferred-citation:
   year: 2026
   url: "https://arxiv.org/abs/2609.37609"
   authors:
-    - given-names: Radhika
-      family-names: Achikanath Chirakkara
+    - given-names: Radhika Achikanath
+      family-names: Chirakkara
     - given-names: Rajdeep
       family-names: Haldar
     - given-names: Zezheng

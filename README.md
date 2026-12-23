@@ -111,7 +111,7 @@ If you use PHASE, please cite the paper accepted at **ICLR 2027**. The entry bel
 ```bibtex
 @article{chirakkara2026phase,
   title = {{PHASE}: Multi-Regime Modeling of Incompressible Magnetohydrodynamics},
-  author = {Achikanath Chirakkara, Radhika and Haldar, Rajdeep and Song, Zezheng and Han, Jiequn},
+  author = {Radhika Achikanath Chirakkara and Rajdeep Haldar and Zezheng Song and Jiequn Han},
   journal = {arXiv preprint arXiv:2609.37609},
   year = {2026}
 }

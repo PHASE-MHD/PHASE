@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use PHASE, please cite the paper below."
+title: PHASE
+type: software
+license: MIT
+repository-code: "https://github.com/PHASE-MHD/PHASE"
+url: "https://huggingface.co/phaseMHD"
+authors:
+  - given-names: Radhika
+    family-names: Achikanath Chirakkara
+  - given-names: Rajdeep
+    family-names: Haldar
+  - given-names: Zezheng
+    family-names: Song
+  - given-names: Jiequn
+    family-names: Han
+preferred-citation:
+  type: article
+  title: "PHASE: Multi-Regime Modeling of Incompressible Magnetohydrodynamics"
+  journal: "arXiv preprint arXiv:2609.37609"
+  year: 2026
+  url: "https://arxiv.org/abs/2609.37609"
+  authors:
+    - given-names: Radhika
+      family-names: Achikanath Chirakkara
+    - given-names: Rajdeep
+      family-names: Haldar
+    - given-names: Zezheng
+      family-names: Song
+    - given-names: Jiequn
+      family-names: Han

@@ -5,17 +5,23 @@
 <h1 align="center">Multi-Regime Modeling of Incompressible Magnetohydrodynamics</h1>
 <p align="center">Radhika Achikanath Chirakkara · Rajdeep Haldar · Zezheng Song · Jiequn Han</p>
 <p align="center">
-  <img alt="Accepted at ICLR 2027" src="https://img.shields.io/badge/ICLR_2027-Accepted-097D80?style=flat-square">
-  <a href="https://arxiv.org/abs/2609.37609"><img alt="Read the paper" src="https://img.shields.io/badge/arXiv-2609.37609-B53249?style=flat-square"></a>
-  <a href="https://huggingface.co/phaseMHD"><img alt="Hugging Face checkpoints" src="https://img.shields.io/badge/Hugging_Face-4_models-FFCA49?style=flat-square"></a>
-  <a href="https://raw.githubusercontent.com/PHASE-MHD/PHASE/main/assets/phase.mp4"><img alt="Watch the 1 minute 51 second overview" src="https://img.shields.io/badge/Watch-1m_51s-305CCB?style=flat-square"></a>
+  <a href="https://iclr.cc/Conferences/2027"><img src="https://iclr.cc/static/core/img/ICLR-logo.svg" height="28" alt="International Conference on Learning Representations"></a>
+  &nbsp; <strong>Accepted at <a href="https://iclr.cc/Conferences/2027">ICLR 2027</a></strong>
+</p>
+
+<p align="center">
+  <a href="https://arxiv.org/abs/2609.37609">📄 Paper</a> &nbsp;·&nbsp;
+  <a href="https://raw.githubusercontent.com/PHASE-MHD/PHASE/main/assets/phase.mp4">▶ Video (1:51)</a> &nbsp;·&nbsp;
+  <a href="https://huggingface.co/phaseMHD">🤗 Models</a> &nbsp;·&nbsp;
+  <a href="docs/README.md">📖 Guides</a> &nbsp;·&nbsp;
+  <a href="#citation">🔖 Cite PHASE</a>
 </p>
 
 How do a conducting fluid and its magnetic field change as turbulence develops? **PHASE predicts both fields from an initial state.** For two-dimensional incompressible magnetohydrodynamics (MHD), one trained operator can handle multiple Reynolds numbers, including values it never saw during training.
 
-[**▶ Watch the research overview**](https://raw.githubusercontent.com/PHASE-MHD/PHASE/main/assets/phase.mp4) · [Get the models](#choose-a-checkpoint) · [Run experiments](#install) · [Cite PHASE](#citation)
+**Get started** · [Choose a checkpoint](#choose-a-checkpoint) · [Install PHASE](#install) · [Evaluate a model](docs/evaluation.md) · [Visualize results](docs/visualization.md)
 
-[![PHASE adds a diffusion correction to the predicted trajectory and projects the result back to divergence-free fields.](assets/overview.png)](https://raw.githubusercontent.com/PHASE-MHD/PHASE/main/assets/phase.mp4)
+[![Watch the video overview. PHASE adds a diffusion correction to the predicted trajectory and projects the result back to divergence-free fields.](assets/overview.png)](https://raw.githubusercontent.com/PHASE-MHD/PHASE/main/assets/phase.mp4)
 
 ## What changes when the flow regime changes?
 
@@ -98,7 +104,9 @@ components are listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 ## Citation
 
-**Accepted at ICLR 2027.** The [preprint](https://arxiv.org/abs/2609.37609) is available on arXiv.
+If you use PHASE, please cite the paper accepted at **ICLR 2027**. The entry below cites the 2026 arXiv preprint.
+
+[📄 Read the PDF](https://arxiv.org/pdf/2609.37609) · [🔖 Citation file](CITATION.cff) · [📚 Download BibTeX](https://raw.githubusercontent.com/PHASE-MHD/PHASE/main/phase.bib)
 
 ```bibtex
 @article{chirakkara2026phase,

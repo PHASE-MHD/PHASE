@@ -25,7 +25,11 @@ How do a conducting fluid and its magnetic field change as turbulence develops? 
 
 https://github.com/user-attachments/assets/9384b27a-0ffd-40c5-9c88-60aa16b40ff4
 
-[Download the video (MP4, 7.8 MB)](https://raw.githubusercontent.com/PHASE-MHD/PHASE/main/assets/phase.mp4) · [View the residual correction diagram](assets/overview.png)
+[Download the video (MP4, 7.8 MB)](https://raw.githubusercontent.com/PHASE-MHD/PHASE/main/assets/phase.mp4)
+
+## PHASE framework
+
+![PHASE adapts POSEIDON with Reynolds-number conditioning to predict velocity and magnetic fields. Conditional diffusion corrects the forecast, and Helmholtz projection keeps both fields divergence-free.](assets/phase-framework.png)
 
 ## What changes when the flow regime changes?
 
